@@ -1,4 +1,8 @@
-Welcome to the GuavaEclipseHelper wiki!
+Welcome to the GuavaEclipsePlugin wiki!
+
+* [Install Instructions](https://github.com/GuavaEclipseHelperTeam/GuavaEclipseHelper/wiki/Install-Instructions)
+* [PreferencePage explained](https://github.com/GuavaEclipseHelperTeam/GuavaEclipseHelper/wiki/Preference-Page-Settings-results-explained)
+* [Release Instructions](https://github.com/GuavaEclipseHelperTeam/GuavaEclipseHelper/wiki/Release-Instructions)
 
 "Guava Eclipse plugin" is an eclipse plugin which will generate following methods using Google guava utilty classes
 

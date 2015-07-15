@@ -2,6 +2,8 @@ Welcome to the GuavaEclipsePlugin wiki!
 
 * [Install Instructions](https://github.com/GuavaEclipseHelperTeam/GuavaEclipseHelper/wiki/Install-Instructions)
 * [PreferencePage explained](https://github.com/GuavaEclipseHelperTeam/GuavaEclipseHelper/wiki/Preference-Page-Settings-results-explained)
+    * [Use MoreObjects in toString Method](https://github.com/GuavaEclipseHelperTeam/GuavaEclipseHelper/wiki/Preference-Page-Settings-results-explained#use-moreobjects-in-tostring-method-requires-guava-180)
+    * [super method behavior](https://github.com/GuavaEclipseHelperTeam/GuavaEclipseHelper/wiki/Preference-Page-Settings-results-explained#use-super-class-methods-tostring-equals-and-hashcode)
 * [Release Instructions](https://github.com/GuavaEclipseHelperTeam/GuavaEclipseHelper/wiki/Release-Instructions)
 
 "Guava Eclipse plugin" is an eclipse plugin which will generate following methods using Google guava utilty classes

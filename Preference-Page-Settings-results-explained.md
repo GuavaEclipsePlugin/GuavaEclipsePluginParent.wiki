@@ -7,14 +7,17 @@ import com.google.common.base.MoreObjects;
 
 public class SampleSimple {
 
-	private int intValue;
+  private int intValue;
 
-	private String strValue;
+  private String strValue;
 
-	@Override
-	public String toString() {
-		return MoreObjects.toStringHelper(this).add("intValue", intValue).add("strValue", strValue).toString();
-	}
+  @Override
+  public String toString() {
+    return MoreObjects.toStringHelper(this)
+        .add("intValue", intValue)
+        .add("strValue", strValue)
+        .toString();
+  }
 
 }
 ```
@@ -26,14 +29,17 @@ import com.google.common.base.Objects;
 
 public class SampleSimple {
 
-	private int intValue;
+  private int intValue;
 
-	private String strValue;
+  private String strValue;
 
-	@Override
-	public String toString() {
-		return Objects.toStringHelper(this).add("intValue", intValue).add("strValue", strValue).toString();
-	}
+  @Override
+  public String toString() {
+    return Objects.toStringHelper(this)
+        .add("intValue", intValue)
+        .add("strValue", strValue)
+        .toString();
+  }
 
 }
 ```
